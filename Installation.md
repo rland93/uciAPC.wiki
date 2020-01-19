@@ -4,6 +4,8 @@ Download the latest version of python: https://www.python.org/downloads/windows/
 
 You will need to configure a virtual environment: see https://docs.python.org/3/library/venv.html.
 
+Once you are inside, your virtual environment, proceed to the next step:
+
 ## Installing *simGlucose* package & dependencies
 After you have activated the virtual environment, you can try to install simGlucose using pip: ```pip install simGlucose```. This will attempt to automatically resolve dependencies, but if you encounter errors, you will need to configure dependencies manually. Download .whl python packages of ```matplotlib```, ```scipy```, etc (whatever fails to install) from https://www.lfd.uci.edu/~gohlke/pythonlibs/. Check first which python3 you have installed by entering ```python3``` into the terminal. You should see a prompt like this:
 
@@ -20,6 +22,3 @@ If that fails, double check that the name matches your python -- if it does not 
 You can remove the .whl from the folder after installation.
 
 Repeat this process until all dependencies within the package are resolved.
-
-## C compiler
-To run multi threaded simulations, you must install a C compiler. Follow the instructions here: https://wiki.python.org/moin/WindowsCompilers
