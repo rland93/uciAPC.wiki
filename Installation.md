@@ -7,7 +7,7 @@ You will need to configure a virtual environment: see https://docs.python.org/3/
 Once you are inside, your virtual environment, proceed to the next step:
 
 ## Installing *simGlucose* package & dependencies (Windows)
-After you have activated the virtual environment, you can try to install simGlucose using pip: ```pip install simGlucose```. This will attempt to automatically resolve dependencies, but if you encounter errors, you will need to configure dependencies manually. Download .whl python packages of ```matplotlib```, ```scipy```, etc (whatever fails to install) from https://www.lfd.uci.edu/~gohlke/pythonlibs/. Check first which python3 you have installed by entering ```python3``` into the terminal. You should see a prompt like this:
+After you have activated the virtual environment, you can try to install simGlucose using pip: ```pip install simGlucose```. This will attempt to automatically resolve dependencies, but if you encounter errors, you may need to install some dependencies manually. Download pre-compiled .whl python packages of ```matplotlib```, ```scipy```, etc (whatever fails to install) from https://www.lfd.uci.edu/~gohlke/pythonlibs/. Check first which python3 you have installed by entering ```python3``` into the terminal. You should see a prompt like this:
 
  ```>>> Python 3.8.1 (tags/v3.8.1:1b293b6, Dec 18 2019, 22:39:24) [MSC v.1916 32 bit (Intel)] on win32```
 
