@@ -13,7 +13,7 @@ After you have activated the virtual environment, you can try to install simGluc
 
  *⚠️ If you see python 2.xx (perhaps 2.7) nothing will work. Go download and configure Python 3.*
 
-You must install the .whl which matches the version of python you have configured. Ie: ```matplotlib‑3.1.2‑cp38‑cp38‑win_amd64.whl``` is matplot lib, version 3.1.2, compiled for python 3.8.xx, 64 bit. Download the preconfigured .whl binary into the project folder.
+You must install the .whl which matches the version of python you have configured. Ie: ```matplotlib‑3.1.2‑cp38‑cp38‑win_amd64.whl``` is matplotlib version 3.1.2, compiled for python 3.8.xx, 64 bit. Download the preconfigured .whl binary into the project folder.
 
 Double check that things match, and install the wheel using e.g. ```pip install matplotlib‑3.1.2‑cp38‑cp38‑win_amd64.whl```
 
