@@ -5,7 +5,7 @@ optional arguments:
 
   + `--batch`           option to batch patients. If selected you must specify an upper and lower range with `-upper` and `-lower`.
 
-  + `-patient PATIENT`  patientID (number 1-30)
+  + `-patient PATIENT`  patientID (number 1-30), if not using --batch
 
   + `-lower LOWER`     lower ID of batch range
 
