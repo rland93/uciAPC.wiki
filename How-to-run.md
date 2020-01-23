@@ -1,4 +1,4 @@
-While in the virtual env, type `python
+While in the virtual env, type `python runController.py -h` to open the help page or add the arguments below:
 
 optional arguments:
   + `-h, --help`        show this help message and exit
