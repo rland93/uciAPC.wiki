@@ -71,7 +71,7 @@ from simglucose.simulation.env import T1DSimEnv
 environment = T1DSimEnv(patient, sim_sensor, sim_pump, sim_scenario)
 ```
 ## Controller 
-Now, we're only missing one thing, a `controller`. See the [Controller]() page for documentation. For now, let's get a controller that does nothing, just to see if our implementation works:
+Now, we're only missing one thing, a `controller`. See the [Controller](https://github.com/rland93/uciAPC/wiki/Controller) page for documentation. For now, let's get a controller that does nothing, just to see if our implementation works:
 ```python
 from controller import blankController
 controller = blankController(0)
@@ -79,8 +79,6 @@ controller = blankController(0)
 The controller object will read CGM values from the simulator environment and respond according to its logic.
 
 ## Running the simulator and results
-
-
 Once we've created a controller, we will want to simulate the response. We create a simulator and run it:
 ```python
 from simglucose.simulation.sim_engine import SimObj, sim
