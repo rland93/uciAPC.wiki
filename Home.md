@@ -1,3 +1,1 @@
-Welcome to the uciAPC wiki!
-
-[How to Install simGlucose](https://github.com/rland93/uciAPC/wiki/Installation)
+Welcome to the uciAPC wiki! Click one of the pages in the right sidebar to get started.
