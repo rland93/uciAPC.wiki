@@ -3,7 +3,7 @@ SimGlucose is a set of software patients, a simulator environment, and a control
 # Patients
 **Software Patients** - these are like real patients, only in software. simGlucose uses a multi-compartment model to estimate blood glucose response to meals:
 
-![https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2681269/figure/fig1/](https://github.com/rland93/uciAPC/tree/master/docs/uvaPadovaSimModel_2008.jpg)
+![https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2681269/figure/fig1/](https://github.com/rland93/uciAPC/blob/master/docs/uvaPadovaSimModel_2008.jpg)
 
 We are not concerned with the internals of the model; instead, we treat the simGlucose implementation as a "black box," measuring only the outputs from the *in silico* sensor and inputs of the *in silico* insulin pump. We trust that the model is accurate enough.
 
@@ -107,4 +107,4 @@ We can evaluate our controller based on the parameters `LGBI`, `HGBI`, and `Risk
 
 We can specify `animate=True` when we instantiate our `simObj`. This will plot the data in real time, as the patient is being simulated. It is significantly slower to animate the simulation, so setting this flag is only useful when quickly prototyping.
 
-The code used here can be found in [example1.py](https://github.com/rland93/uciAPC/examples/example1.py).
+The code used here can be found in [example1.py](https://github.com/rland93/uciAPC/blob/master/examples/example1.py).
