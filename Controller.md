@@ -1,5 +1,3 @@
-# The `Controller` class
-
 ## `policy` (must be implemented):
 
 ### Inputs:
