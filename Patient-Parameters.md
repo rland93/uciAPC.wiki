@@ -25,7 +25,7 @@ Patient data is stored within the /params/ folder inside simGlucose.
 + **x0_11**
 + **x0_12**
 + **x0_13**
-+ **BW**
++ **BW** Body weight, in kg
 + **EGPb**
 + **Gb**
 + **Ib**
