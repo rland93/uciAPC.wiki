@@ -67,7 +67,7 @@ Patient data is stored within the /params/ folder inside simGlucose.
 + **ka1**
 + **ka2**
 + **dosekempt**
-+ **u2ss** Steady state insulin rate per kilogram pmol/(L * kg). Basal rate in U/min; therefore, `basal=u2ss * BW / 6000`
++ **u2ss** Steady state insulin rate per kilogram pmol/(L * kg). Basal rate in U/min; therefore, `basal=u2ss * BW / 6000` will deliver a perfect basal rate.
 + **isc1ss**
 + **isc2ss**
 + **kp1**
